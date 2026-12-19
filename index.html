@@ -1,16 +1,115 @@
-{
-  "name": "pastel-patisserie-menu",
-  "private": true,
-  "version": "1.0.0",
-  "type": "module",
-  "scripts": { "dev": "vite", "build": "vite build", "preview": "vite preview" },
-  "dependencies": {
-    "@supabase/supabase-js": "^2.49.1",
-    "lucide-react": "^0.468.0",
-    "qrcode.react": "^4.2.0",
-    "react": "^18.3.1",
-    "react-dom": "^18.3.1"
-  },
-  "devDependencies": { "@vitejs/plugin-react": "^4.3.4", "vite": "^6.0.7" }
+<!DOCTYPE html>
+
+<html lang="tr">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<meta name="theme-color" content="#100d0a">
+
+<title>pastel atelier | Menü</title>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<style>
+
+:root {
+
+  --bg:#100d0a;
+
+  --panel:#1c1712;
+
+  --panel2:#241c15;
+
+  --gold:#d8b77e;
+
+  --gold2:#f0d5a5;
+
+  --cream:#f5ead8;
+
+  --muted:#b9a58b;
+
+  --line:#5a4530;
+
 }
 
+* { box-sizing:border-box; }
+
+body {
+
+  margin:0;
+
+  background:radial-gradient(ellipse at top,#302115 0,#100d0a 48%);
+
+  color:var(--cream);
+
+  font-family:Arial,sans-serif;
+
+}
+
+button,input,textarea,select { font:inherit; }
+
+button { cursor:pointer; }
+
+.top {
+
+  max-width:1100px;
+
+  margin:auto;
+
+  padding:25px 18px 10px;
+
+  text-align:center;
+
+}
+
+.logo {
+
+  width:176px;
+
+  height:176px;
+
+  object-fit:contain;
+
+  border-radius:50%;
+
+  display:block;
+
+  margin:0 auto 14px;
+
+  box-shadow:0 12px 45px #0009;
+
+}
+
+.tagline {
+
+  font:italic 26px Georgia,serif;
+
+  color:var(--gold2);
+
+  margin:12px auto 24px;
+
+}
+
+.hero {
+
+  max-width:1100px;
+
+  margin:0 auto 25px;
+
+  height:210px;
+
+  border-radius:16px;
+
+  background-size:cover;
+
+  background-position:center;
+
+}
+
+</style>
+
+</head>
