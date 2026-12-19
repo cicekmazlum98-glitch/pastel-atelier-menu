@@ -204,3 +204,110 @@ footer {
 </style>
 
 </head>
+<body>
+
+<header class="top">
+  <img id="brandLogo" class="logo" src="" alt="Pastel Atelier">
+  <div class="tagline">Lezzetin zarif hali</div>
+</header>
+
+<section class="hero" id="hero"></section>
+
+<main class="container">
+  <nav class="categories" id="categories">
+    <button class="active" onclick="filterCategory(null,this)">Tümü</button>
+  </nav>
+
+  <section class="products" id="products">
+    <p>Menü yükleniyor...</p>
+  </section>
+</main>
+
+<footer>
+  <p>PASTEL ATELIER</p>
+  <small>PATISSERIE · CATERING · EVENTS</small>
+</footer>
+
+<section id="admin">
+  <h2>Yönetim Paneli</h2>
+  <div id="login">
+    <input id="email" type="email" placeholder="E-posta">
+    <input id="password" type="password" placeholder="Şifre">
+    <button onclick="login()">Giriş Yap</button>
+  </div>
+  <div id="dashboard" hidden>
+    <h3>Kategori ekle</h3>
+    <input id="catName" placeholder="Kategori adı">
+    <button onclick="addCategory()">Ekle</button>
+
+    <h3>Ürün ekle</h3>
+    <input id="productName" placeholder="Ürün adı">
+    <textarea id="description" placeholder="Ürün açıklaması"></textarea>
+    <input id="price" type="number" placeholder="Fiyat">
+    <select id="categorySelect"></select>
+    <input id="photo" type="file" accept="image/*">
+    <button onclick="addProduct()">Ürün ekle</button>
+
+    <h3>Ürün listesi</h3>
+    <div id="adminProducts"></div>
+    <button onclick="logout()">Çıkış yap</button>
+  </div>
+</section>
+<body>
+
+<header class="top">
+  <img id="brandLogo" class="logo" src="" alt="Pastel Atelier">
+  <div class="tagline">Lezzetin zarif hali</div>
+</header>
+
+<section class="hero" id="hero"></section>
+
+<main class="container">
+  <nav class="categories" id="categories">
+    <button class="active" onclick="filterCategory(null,this)">Tümü</button>
+  </nav>
+
+  <section class="products" id="products">
+    <p>Menü yükleniyor...</p>
+  </section>
+</main>
+
+<footer>
+  <p>PASTEL ATELIER</p>
+  <small>PATISSERIE · CATERING · EVENTS</small>
+</footer>
+
+<section id="admin">
+  <h2>Yönetim Paneli</h2>
+  <div id="login">
+    <input id="email" type="email" placeholder="E-posta">
+    <input id="password" type="password" placeholder="Şifre">
+    <button onclick="login()">Giriş Yap</button>
+  </div>
+  <div id="dashboard" hidden>
+    <h3>Kategori ekle</h3>
+    <input id="catName" placeholder="Kategori adı">
+    <button onclick="addCategory()">Ekle</button>
+
+    <h3>Ürün ekle</h3>
+    <input id="productName" placeholder="Ürün adı">
+    <textarea id="description" placeholder="Ürün açıklaması"></textarea>
+    <input id="price" type="number" placeholder="Fiyat">
+    <select id="categorySelect"></select>
+    <input id="photo" type="file" accept="image/*">
+    <button onclick="addProduct()">Ürün ekle</button>
+
+    <h3>Ürün listesi</h3>
+    <div id="adminProducts"></div>
+    <button onclick="logout()">Çıkış yap</button>
+  </div>
+</section>
+
+
+
+
+
+
+
+
+  
